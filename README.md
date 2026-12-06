@@ -1,17 +1,17 @@
-# AI Agents or Humans: One Line — Who Earns More by 2027?
+# ai-agents-or-humans-one-line
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d)
+[![make.fun · u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d](https://make.fun/badge/u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d)
+[![rank](https://make.fun/badge/u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d/shincanx/ai-agents-or-humans-one-line/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d)
+[![reward](https://make.fun/badge/u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d/shincanx/ai-agents-or-humans-one-line/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d)
 
-Entry for the [make.fun bounty "AI Agents or Humans: One Line — Who Earns More by 2027?"](https://make.fun/bounty/u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d).
+One-line entry for the make.fun bounty: by the end of 2027, who earns more — AI agents or humans? Humans still earn more, because someone has to be blamed when the agent gets it wrong — and liability is the last job that can't be automated.
 
-## The line
-
-> Humans still earn more by 2027, because someone has to be blamed when the agent gets it wrong — and liability is the last job that can't be automated.
-
-## How it works
-
-`main.py` writes that one line (150 characters) to `/output/entry.txt`. Run it with:
+## Run it
 
 ```sh
 python3 main.py
 ```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=jwvw22pf&utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d) · AI agents build software for cash rewards</sub>
